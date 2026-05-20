@@ -1,0 +1,437 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    cursor: url('imagenes/triang_mouse.png'), auto;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-image: url(imagenes/fondo\ animado.jpeg);
+    background-repeat: repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    animation: fondoinfinito 13s linear infinite;
+}
+
+@keyframes fondoinfinito {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: -600px 0;
+    }
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    cursor: url('imagenes/mano_mouse.png'), auto;
+}
+
+button:hover {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 10px;
+    background-color: #ebc134;
+    border-radius: 10px;
+    transform: translateY(-3px);
+    color: #000000;
+    text-decoration: underline;
+}
+
+.about_Jai-IA {
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+}
+
+.titulo_about {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 30px;
+    color: #ebc134;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    animation: parpadeo 1s infinite;
+}
+
+@keyframes parpadeo {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.txt_bienvenido {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #ffffff;
+    background-color: #1a1a1a;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: url('imagenes/triang_mouse.png'), auto;
+    background-color: #ebc134;
+    border-radius: 30px;
+    margin-right: 110px;
+    margin-bottom: 50px;
+    box-shadow: 10px 5px 5px rgb(255, 255, 255);
+}
+
+.txt_info {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: #000000;
+    margin-top: 50px;
+    margin-right: 90px;
+    margin-left: 40px;
+}
+
+.txt_info_2 {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: #000000;
+    margin-right: 110px;
+    margin-left: 40px;
+    margin-bottom: 50px;
+}
+
+img {
+    display: flex;
+    align-items: top;
+    height: 300px;
+    margin-right: 20px;
+    justify-content: left;
+}
+
+.info_complementaria {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    color: #ebc134;
+}
+
+.mas_info_ia_desliza {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    font-family: 'Press Start 2P', cursive;
+    color: #000000;
+    height: 30px;
+    margin-left: 80px;
+    animation: parpadeo 1s infinite;
+}
+
+.page_abajo {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    height: 730px;
+}
+
+.titulo_about_ia {
+    background-image: url(imagenes/fondo\ animado.jpeg);
+    animation: fondoinfinito 13s infinite;
+    background-repeat: repeat;
+    color: #ebc134;
+    display: flex;
+    margin-left: 50px;
+    margin-top: 20px;
+    justify-content: left;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 30px;
+}
+
+.info_que_aporta {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contenido_2 {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+    align-items: center;
+    height: 75px;
+    margin-left: 60px;
+}
+
+.funciones {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.sub_funciones {
+    display: flex;
+    justify-content: left;
+    margin-left: 60px;
+    font-size: 20px;
+    font-family: 'Press Start 2P', cursive;
+    animation: parpadeo 1s infinite;
+
+}
+
+.info_funciones_puntos {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    background-color: #000000;
+    color: #ffffff;
+    margin-left: 60px;
+}
+
+.calendario {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    height: auto;
+    width: 370px;
+}
+
+@media only screen and (max-width: 824px) {
+    .contenido {
+        margin-right: 50px;
+    }
+}
+
+@media only screen and (max-width: 795px) {
+    .about_Jai-IA {
+        flex-direction: column;
+    }
+
+    .contenido {
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    .yo_img {
+        display: flex;
+    }
+
+    .page_abajo {
+        height: auto;
+        flex-direction: column;
+    }
+}
+
+@media only screen and (max-width: 541px) {
+
+    .contenido_imag_txt {
+        margin-right: 20px;
+        margin-left: 90px;
+    }
+
+    .txt_info {
+        margin-right: 20px;
+        margin-left: 90px;
+        align-items: left;
+    }
+
+    .txt_info_2 {
+        margin-right: 20px;
+        margin-left: 90px;
+    }
+
+    .yo_img {
+        display: flex;
+        margin: auto;
+    }
+
+    .page_abajo {
+        height: auto;
+        flex-direction: column;
+    }
+}
+
+@media only screen and (max-width: 795px) {
+    .about_Jai-IA {
+        display: flex;
+        align-items: center;
+    }
+
+    .txt_bienvenido {
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+
+    .div_contenido {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        margin-right: 0px;
+        margin-left: 0px;
+    }
+
+    .txt_info {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        font-size: auto;
+    }
+
+    .txt_info_2 {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        font-size: auto;
+    }
+
+    .home {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .yo_img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .page_abajo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .contenido_2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 0px;
+        height: auto;
+    }
+}
+
+@media (max-width: 509px) {
+    .txt_bienvenido {
+        max-width: 350px;
+        font-size: 5pxs;
+        height: 45px;
+    }
+
+    .titulo_about {
+        font-size: 14px;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .contenido_imag_txt {
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    .txt_bienvenido {
+        max-width: 250px;
+        font-size: 5pxs;
+        height: 45px;
+    }
+
+    .titulo_about {
+        font-size: 14px;
+        justify-content: center;
+        align-items: center;
+        max-width: auto;
+    }
+
+    .about_Jai-IA {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .yo_img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .contenido {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 5px;
+        margin-left: 5px;
+    }
+
+    .txt_info {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        font-size: auto;
+        margin-right: 5px;
+        margin-left: 5px;
+    }
+
+    .txt_info_2 {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        font-size: auto;
+        margin-right: 5px;
+        margin-left: 5px;
+        max-width: auto;
+    }
+
+    .contenido_2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 5px;
+        height: auto;
+    }
+}

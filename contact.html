@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaiNote</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles_contact.css">
+    <!--Aqui pongo el icono de la pagina que se muestra en la pestaña del navegador y en los marcadores.-->
+    <link rel="shortcut icon" href="imagenes/Icono.png" type="imagen/x-icon">
+</head>
+
+<body>
+    <section class="home">
+        <nav class="menu">
+            <button class="menu_item" onclick="location.href='index.html'">Home</button>
+            <button class="menu_item" onclick="location.href='about_jai.html'">About</button>
+            <button class="menu_item" onclick="location.href='product.html'">Product</button>
+            <button class="menu_item" onclick="location.href='contact.html'">Contact</button>
+        </nav>
+        <h1>Contact Me</h1>
+    </section>
+    <section class="contacto">
+        <div class="mi_info">
+            <p>puellojaime2003@gmail.com</p>
+            <p>+57 (315) 544-442-237</p>
+            <p>Ca 20 # 57-22 <br> Girón</p>
+        </div>
+        <form class="contact-form">
+            <label>Nombre (requiredo)</label>
+            <div class="row">
+                <input type="txt" name="Primer_nombre" placeholder="Nombres" required>
+                <input type="txt" name="last_name" placeholder="Apellidos">
+            </div>
+            <label>Email (requiredo)</label>
+            <input type="email" name="email" required>
+
+            <label>Mensaje (requiredo)</label>
+            <textarea name="message" rows="3" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</body>
+
+</html>
